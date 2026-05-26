@@ -64,3 +64,10 @@ npm run start
 - **Expo Go (iOS/Android):** Scan the QR code displayed in the terminal using your camera app (iOS) or Expo Go app (Android).
 - **Web Browser:** Press `w` in the terminal to launch the web version.
 - **Simulators:** Press `a` for Android Emulator or `i` for iOS Simulator (requires Xcode/Android Studio).
+
+
+## Expo Go Link
+- https://expo.dev/preview/update?message=Expo+Go+share&updateRuntimeVersion=1.0.0&createdAt=2026-05-26T13%3A29%3A53.665Z&slug=exp&projectId=ddc192d6-9bb1-4602-a560-be093c48734a&group=25340e60-8286-4c97-b028-8f40254b58ad
+
+## Demo Video
+- 
