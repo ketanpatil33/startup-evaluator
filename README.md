@@ -70,4 +70,4 @@ npm run start
 - https://expo.dev/preview/update?message=Expo+Go+share&updateRuntimeVersion=1.0.0&createdAt=2026-05-26T13%3A29%3A53.665Z&slug=exp&projectId=ddc192d6-9bb1-4602-a560-be093c48734a&group=25340e60-8286-4c97-b028-8f40254b58ad
 
 ## Demo Video
-- 
+- https://www.loom.com/share/f07d8dc61c074b158a3f4495b612c5d2
