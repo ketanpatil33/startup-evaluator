@@ -41,7 +41,7 @@ export function Surface({
 
 type GradientSurfaceProps = ViewProps & {
   theme: FintechTheme;
-  colors: [string, string];
+  colors: readonly [string, string];
 };
 
 export function GradientSurface({

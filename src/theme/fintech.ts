@@ -1,5 +1,7 @@
 export type FintechTheme = ReturnType<typeof getTheme>;
 
+type GradientStops = readonly [string, string];
+
 const darkPalette = {
   background: "#000000",
   backgroundSecondary: "#0A0A0A",
@@ -55,16 +57,18 @@ const lightPalette = {
 export function getTheme(isDarkMode: boolean) {
   const colors = isDarkMode ? darkPalette : lightPalette;
 
+  const gradients = {
+    hero: (isDarkMode ? ["#141414", "#050505"] : ["#FFFFFF", "#F3F3F3"]) as GradientStops,
+    accent: (isDarkMode ? ["#3A3A3A", "#FFFFFF"] : ["#1A1A1A", "#4A4A4A"]) as GradientStops,
+    success: ["#4FD6A2", "#179B69"] as GradientStops,
+    warning: ["#FFD16E", "#D89008"] as GradientStops,
+    danger: ["#FF9A9A", "#EA5B5B"] as GradientStops,
+    surface: (isDarkMode ? ["#181818", "#101010"] : ["#FFFFFF", "#F6F6F6"]) as GradientStops,
+  };
+
   return {
     colors,
-    gradients: {
-      hero: isDarkMode ? (["#141414", "#050505"] as [string, string]) : (["#FFFFFF", "#F3F3F3"] as [string, string]),
-      accent: isDarkMode ? (["#3A3A3A", "#FFFFFF"] as [string, string]) : (["#1A1A1A", "#4A4A4A"] as [string, string]),
-      success: ["#4FD6A2", "#179B69"] as [string, string],
-      warning: ["#FFD16E", "#D89008"] as [string, string],
-      danger: ["#FF9A9A", "#EA5B5B"] as [string, string],
-      surface: isDarkMode ? (["#181818", "#101010"] as [string, string]) : (["#FFFFFF", "#F6F6F6"] as [string, string]),
-    },
+    gradients,
     spacing: {
       xs: 6,
       sm: 10,
